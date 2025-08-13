@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <title>AI ReviewZen v2</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="md:mx-auto px-5 max-w-screen-md">
+    <img class="my-[15px] mx-auto" src="images/logo.png" alt="" />
+    
+    <!-- banner section -->
+    <div class="relative h-32 w-full">
+      <img
+        class="h-[100px] mr-[20px] ml-[45px] rounded-[50px] banner_img"
+        src="images/resturent.jpg"
+        alt=""
+      />
+      <div class="absolute top-[-5px] left-[5px] rounded-full w-full">
+        <img
+          class="w-[110px] h-[110px] rounded-full border-5 border-white"
+          src="images/image 4.svg"
+          alt=""
+        />
+      </div>
+    </div>
+    <!-- heading section -->
+    <h1 class="font-bold text-3xl text-center mb-[20px]">Four Seasons Restaurant</h1>
+    <!-- form section -->
+    <form action="">
+      <!-- checkbox section -->
+      <div class="flex gap-[10px] flex-wrap">
+        <!-- food quality btn -->
+        <div>
+          <input
+            id="food-quality"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="food-quality"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Food Quality
+          </label>
+        </div>
+        <!-- service btn -->
+        <div>
+          <input
+            id="service"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="service"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Service
+          </label>
+        </div>
+        <!-- Reservation Process btn -->
+        <div>
+          <input
+            id="reservation"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="reservation"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Reservation Process
+          </label>
+        </div>
+        <!-- Ambiance btn -->
+        <div>
+          <input
+            id="ambiance"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="ambiance"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Ambiance
+          </label>
+        </div>
+        <!-- Pricing Transparency btn -->
+        <div>
+          <input
+            id="menu_variety"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="menu_variety"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Pricing Transparency
+          </label>
+        </div>
+        <!-- Parking btn -->
+        <div>
+          <input
+            id="parking"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="parking"
+            class="cursor-pointer px-[18px] py-[9px] rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Parking
+          </label>
+        </div>
+        <!-- Value for Money btn -->
+        <div>
+          <input
+            id="money"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="money"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Value for Money
+          </label>
+        </div>
+        <!-- Menu Variety btn -->
+        <div>
+          <input
+            id="menu"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="menu"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Menu Variety
+          </label>
+        </div>
+        <!-- Cleanliness btn -->
+        <div>
+          <input
+            id="cleanliness"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="cleanliness"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Cleanliness
+          </label>
+        </div>
+        <!-- Portion Size btn -->
+        <div>
+          <input
+            id="portion"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="portion"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Portion Size
+          </label>
+        </div>
+        <!-- Speed of Service btn -->
+        <div>
+          <input
+            id="speed"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="speed"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Speed of Service
+          </label>
+        </div>
+        <!-- Noise Levels btn -->
+        <div>
+          <input
+            id="noise"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="noise"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Noise Levels
+          </label>
+        </div>
+        <!-- Staff Friendliness  btn -->
+        <div>
+          <input
+            id="staff"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="staff"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Staff Friendliness
+          </label>
+        </div>
+        <!-- Accessibility btn -->
+        <div>
+          <input
+            id="accessibility"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="accessibility"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Accessibility
+          </label>
+        </div>
+        <!-- Location btn -->
+        <div>
+          <input
+            id="location"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="location"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Location
+          </label>
+        </div>
+        <!-- Child-friendliness btn -->
+        <div>
+          <input
+            id="child-friendliness"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="child-friendliness"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Child-friendliness
+          </label>
+        </div>
+        <!-- Beverage Quality btn -->
+        <div>
+          <input
+            id="beverage"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="beverage"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Beverage Quality
+          </label>
+        </div>
+        <!-- Lighting btn -->
+        <div>
+          <input
+            id="lighting"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="lighting"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Lighting
+          </label>
+        </div>
+        <!-- Overall Experience btn -->
+        <div>
+          <input
+            id="experience"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="experience"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Overall Experience
+          </label>
+        </div>
+        <!-- Hygiene Standards btn -->
+        <div>
+          <input
+            id="hygiene"
+            type="checkbox"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="hygiene"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+            Hygiene Standards
+          </label>
+        </div>
+      </div>
+      <!-- creativity section -->
+      <h3 class="text-[22px] font-semibold my-[20px]">Creativity</h3>
+      <div class="flex gap-[10px] flex-wrap">
+        <!-- Normal btn -->
+        <div>
+          <input
+            id="normal"
+            type="radio"
+            name="creativity"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="normal"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Normal
+          </label>
+        </div>
+        <!-- High btn -->
+        <div>
+          <input
+            id="high"
+            type="radio"
+            name="creativity"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="high"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          High
+          </label>
+        </div>
+        <!-- super btn -->
+        <div>
+          <input
+            id="super"
+            type="radio"
+            name="creativity"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="super"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Super
+          </label>
+        </div>
+      </div>
+      <!-- Tone section -->
+      <h3 class="text-[22px] font-semibold my-[20px]">Tone</h3>
+      <div class="flex gap-[10px] flex-wrap mb-5">
+        <!-- default btn -->
+        <div>
+          <input
+            id="default"
+            type="radio"
+            name="tone"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="default"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Default
+          </label>
+        </div>
+        <!-- Formal btn -->
+        <div>
+          <input
+            id="formal"
+            type="radio"
+            name="tone"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="formal"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Formal
+          </label>
+        </div>
+        <!-- Passionate btn -->
+        <div>
+          <input
+            id="passionate"
+            type="radio"
+            name="tone"
+            class="hidden peer custom__checkbox-input"
+          />
+          <label
+            for="passionate"
+            class="cursor-pointer rounded-full font-semibold inline-block custom__checkbox-label"
+          >
+          Passionate
+          </label>
+        </div>
+      </div>
+      <!-- generate section -->
+      <input
+        type="text"
+        placeholder="e.g. food, service, overall experience"
+        class="w-full h-[60px] bg-linear-to-r from-[#E6F6FF] to-[#F7F0FF] rounded-full px-5 placeholder-[#3F86C6] form-control focus:outline-none"
+      />
+      <button
+      class="w-full h-[60px] mt-[10px] rounded-full bg-gradient-to-r from-[#3F86C6] from-0% hover:from-[#3F86C6] from-0% via-[#C65BA6] via-60% hover:via-[#3F86C6] via-60% via-[#EE4077] via-80% hover:via-[#986AF4] via-80% to-[#F05524] to-100% hover:to-[#986AF4] to-100% text-white font-semibold cursor-pointer text-sm"
+      >
+        Generate
+      </button>
+    </form>
+    <!-- Result section -->
+    <div class="my-[20px]">
+      <h3 class="text-[22px] font-semibold mb-5">Your Results</h3>
+      <div class="bg-linear-to-r from-[#E6F6FF] to-[#F7F0FF] rounded-[30px]">
+        <p class="p-5 font-semibold">
+          I recently had the pleasure of dining at Four Seasons Restaurant, and
+          I must say, the experience exceeded my expectations. From the moment I
+          stepped in, I was greeted with a warm and welcoming atmosphere,
+          setting the stage for what turned out to be a truly enjoyable meal.
+        </p>
+        <div class="container grid place-items-end">
+          <div class="copy-text">
+            <a class="" href="javascript:void(0);"><img class="" src="images/copy.png" alt="" /></a>
+          </div>
+        </div>
+      </div>
+      <button
+        class="w-full h-[60px] mt-[10px] rounded-full bg-gradient-to-r from-[#3F86C6] hover:from-[#3F86C6] from-0% hover:via-[#C65BA6] via-60% hover:via-[#EE4077] via-80% to-[#986AF4] hover:to-[#F05524] to-100% text-white font-semibold cursor-pointer"
+      >
+        Give Review
+      </button>
+    </div>
+    <!-- share section -->
+    <div class="my-[20px]">
+      <h3 class="text-[22px] font-semibold my-[20px]">Share Also</h3>
+      <div class="flex gap-[10px]">
+        <a class="bg-linear-to-r from-[#E6F6FF] to-[#F7F0FF] w-10 h-10 rounded-full flex items-center justify-center" href="">
+          <img src="images/facebook.png" alt="" />
+        </a>
+        <a class="bg-linear-to-r from-[#E6F6FF] to-[#F7F0FF] w-10 h-10 rounded-full flex items-center justify-center" href="">
+          <img src="images/google.png" alt="" />
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
